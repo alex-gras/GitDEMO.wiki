@@ -1,3 +1,3 @@
 Welcome to the GitDEMO wiki!
 
-Gollum webhook Testing - DEMO
+DEMO - Gollum webhook Testing 
